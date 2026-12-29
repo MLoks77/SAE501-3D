@@ -1,5 +1,5 @@
-Chef du groupe :
+Chef du groupe : Alexis Thevin
 
-Membres du groupe :
+Membres du groupe : Imene Lachab, Kilian Corpet, Ylan-Tamta Tchugomtseu
 
-Sujet et salle :
+Sujet et salle : Réalité augmentée avec QR codes + 319
