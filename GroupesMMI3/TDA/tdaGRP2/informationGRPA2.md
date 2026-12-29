@@ -1,5 +1,5 @@
-Chef du groupe :
+Chef du groupe : Erwan Picard Alvarez
 
-Membres du groupe :
+Membres du groupe : Lucas Robert, Sofiane Saidj, Jeremy Paradis
 
-Sujet et salle :
+Sujet et salle : Visite en VR + 312
